@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shonar Bank</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  
+    <div class="container">
+      <h1 class="h-primary">Welcome to Shonar Bank</h1>
+      <div class="content-area">
+        <label for="username">User Name</label>
+        <input id="username" type="text" placeholder="Enter Username " required/> <br />
+        <label for="username">Password</label>
+        <input id="password" type="password" placeholder="Enter Password " required />
+      </div>
+      <button id="login">Login</button> <!--login click-->
+    </div>
+
+    <!-- Summary Cards -->
+     <div class="temp">
+
+    <div class="summary">
+      <div class="card deposit-card">
+        <h3>Deposit</h3>
+        <h2>$ <span id="currentAmount">00</span></h2> <!--total deposit-->
+      </div>
+      <div class="card withdraw-card">
+        <h3>Withdraw</h3>
+        <h2>$<span id="withdrawBalance">00</span></h2> <!--withdrawBalance-->
+      </div>
+      <div class="card balance-card">
+        <h3>Balance</h3>
+        <h2>$<span id="totalbalance">1240</span></h2> <!--add all balance -->
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+      <div class="action-box">
+        <h3>Deposit</h3>
+        <input id="depositAmount" type="number" placeholder="$ amount you want to deposit" required/> <!--deposit amount-->
+        <button id="deposit">Deposit</button> <!--deposit click-->
+      </div>
+      <div class="action-box">
+        <h3>Withdraw</h3>
+        <input id="withdrawAmount" type="number" placeholder="$ amount you want to withdraw" required/>  <!--withdraw amount-->
+        <button id="withdrawBtn">Withdraw</button> <!--Btn-->
+      </div>
+    </div>
+  </div>
+    <script src="script.js"></script>
+  </body>
+</html>
